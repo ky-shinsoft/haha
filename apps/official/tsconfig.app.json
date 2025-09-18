@@ -13,7 +13,7 @@
   },
   "references": [
     {
-      "path": "../../packages/utils/tsconfig.lib.json"
+      "path": "../../packages/ui/tsconfig.lib.json"
     }
   ],
   "include": [
